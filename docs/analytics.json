@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T05:30:37.106594+07:00",
+  "updated": "2026-11-29T04:35:32.610904+07:00",
   "brand": "pikupiku",
   "account": {
     "username": "kids.pikupiku",
     "followers_count": 1,
-    "media_count": 7,
+    "media_count": 8,
     "id": "29923203183936368"
   },
   "followers_history": [
@@ -51,9 +51,29 @@
     {
       "date": "2026-11-28",
       "followers": 1
+    },
+    {
+      "date": "2026-11-29",
+      "followers": 1
     }
   ],
   "posts": [
+    {
+      "id": "20261123-0110-04",
+      "pillar": "Info Produk",
+      "topic": "Solusi mengatur rutinitas dengan template digital",
+      "hook": "Rumah berantakan dan tugas menumpuk setiap hari?",
+      "published_at": "2026-11-28T16:24:46.022058+07:00",
+      "permalink": "https://www.instagram.com/p/DgR7WpyFjDb/",
+      "metrics": {
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0
+      }
+    },
     {
       "id": "20261123-0110-03",
       "pillar": "Uang Keluarga",
