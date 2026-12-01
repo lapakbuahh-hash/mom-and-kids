@@ -2438,7 +2438,7 @@
     "published_at": "2026-11-28T16:24:46.022058+07:00",
     "permalink": "https://www.instagram.com/p/DgR7WpyFjDb/",
     "metrics": {
-      "reach": 0,
+      "reach": 1,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2496,12 +2496,12 @@
     "published_at": "2026-11-29T19:44:10.824405+07:00",
     "permalink": "https://www.instagram.com/p/DgU2-RIGwbM/",
     "metrics": {
-      "reach": 0,
-      "likes": 0,
+      "reach": 1,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     }
   },
   {
