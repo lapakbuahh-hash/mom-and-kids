@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:38:29.143729+07:00",
+  "updated": "2026-12-08T10:22:32.086423+07:00",
   "brand": "pikupiku",
   "account": {
     "username": "kids.pikupiku",
@@ -82,6 +82,10 @@
     },
     {
       "date": "2026-12-07",
+      "followers": 1
+    },
+    {
+      "date": "2026-12-08",
       "followers": 1
     }
   ],
