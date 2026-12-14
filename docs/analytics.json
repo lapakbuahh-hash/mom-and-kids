@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:31:13.808304+07:00",
+  "updated": "2026-12-14T11:51:56.044016+07:00",
   "brand": "pikupiku",
   "account": {
     "username": "kids.pikupiku",
@@ -107,6 +107,10 @@
     {
       "date": "2026-12-13",
       "followers": 1
+    },
+    {
+      "date": "2026-12-14",
+      "followers": 1
     }
   ],
   "posts": [
@@ -118,12 +122,12 @@
       "published_at": "2026-11-29T19:44:10.824405+07:00",
       "permalink": "https://www.instagram.com/p/DgU2-RIGwbM/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
@@ -134,7 +138,7 @@
       "published_at": "2026-11-28T16:24:46.022058+07:00",
       "permalink": "https://www.instagram.com/p/DgR7WpyFjDb/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -150,12 +154,12 @@
       "published_at": "2026-11-26T22:54:16.611892+07:00",
       "permalink": "https://www.instagram.com/p/DgNeWAxoJax/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
@@ -166,12 +170,12 @@
       "published_at": "2026-11-25T22:37:08.211532+07:00",
       "permalink": "https://www.instagram.com/p/DgK3luzkbNS/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
@@ -182,12 +186,12 @@
       "published_at": "2026-11-24T09:16:10.694199+07:00",
       "permalink": "https://www.instagram.com/p/DgG3IlJlgCg/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
@@ -198,12 +202,12 @@
       "published_at": "2026-11-23T08:20:49.268105+07:00",
       "permalink": "https://www.instagram.com/p/DgEMAA5FLx8/",
       "metrics": {
-        "reach": 1,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
@@ -214,12 +218,12 @@
       "published_at": "2026-11-01T20:57:36.592776+07:00",
       "permalink": "https://www.instagram.com/p/DfM5H8Vm1fy/",
       "metrics": {
-        "reach": 2,
+        "reach": 0,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1
+        "total_interactions": 0
       }
     },
     {
