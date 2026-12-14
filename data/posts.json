@@ -2980,5 +2980,242 @@
     ],
     "created_at": "2026-12-07T01:59:45.450678+07:00",
     "attempts": 0
+  },
+  {
+    "pillar": "Main Seru",
+    "topic": "Ide aktivitas sortir warna sederhana untuk balita",
+    "hook": "Anak bosan main itu-itu saja di rumah?",
+    "subhook": "Yuk coba permainan sortir warna, simpel dan bikin anteng.",
+    "slides": [
+      {
+        "heading": "Siapkan benda di rumah",
+        "body": "Cari benda warna-warni seperti kaos kaki atau mainan. Kumpulkan jadi satu wadah besar."
+      },
+      {
+        "heading": "Gunakan wadah pemisah",
+        "body": "Pakai mangkuk atau kotak sesuai warna benda. Bunda bisa kasih contoh sekali saja."
+      },
+      {
+        "heading": "Biarkan si kecil mencoba",
+        "body": "Biar dia yang masukin benda ke wadah yang pas. Nggak perlu rapi, yang penting dia seru."
+      }
+    ],
+    "cta_text": "Simpan ide ini buat main nanti ya, Bunda.",
+    "caption": "Kadang suka bingung ya Bun, mau ajak si kecil main apa lagi hari ini? Padahal mainan edukatif nggak harus mahal lho. Cukup pakai barang di sekitar, dia udah bisa belajar sortir warna sambil melatih fokus. Kalau si kecil lagi asik main gini, Bunda bisa deh napas bentar sambil minum kopi hangat. Pernah coba ajak si kecil sortir barang di rumah belum nih? Cerita di bawah yuk! 🧸✨💛",
+    "hashtags": [
+      "#pikupiku",
+      "#momandkids",
+      "#parentingindonesia",
+      "#ibumuda",
+      "#belajarsambilbermain",
+      "#maindirumah",
+      "#aktivitasanak",
+      "#idebermainanak",
+      "#parentingpraktis",
+      "#mainanedukatif"
+    ],
+    "full_caption": "Kadang suka bingung ya Bun, mau ajak si kecil main apa lagi hari ini? Padahal mainan edukatif nggak harus mahal lho. Cukup pakai barang di sekitar, dia udah bisa belajar sortir warna sambil melatih fokus. Kalau si kecil lagi asik main gini, Bunda bisa deh napas bentar sambil minum kopi hangat. Pernah coba ajak si kecil sortir barang di rumah belum nih? Cerita di bawah yuk! 🧸✨💛\n\n#pikupiku #momandkids #parentingindonesia #ibumuda #belajarsambilbermain #maindirumah #aktivitasanak #idebermainanak #parentingpraktis #mainanedukatif",
+    "id": "20261214-0917-01",
+    "status": "draft",
+    "scheduled_at": "2026-12-15T09:00:00+07:00",
+    "images": [
+      "slide_01.jpg",
+      "slide_02.jpg",
+      "slide_03.jpg",
+      "slide_04.jpg",
+      "slide_05.jpg"
+    ],
+    "created_at": "2026-12-14T09:17:35.912329+07:00",
+    "attempts": 0
+  },
+  {
+    "pillar": "Dapur Bunda",
+    "topic": "Trik stok bahan makanan agar masak MPASI lebih cepat",
+    "hook": "Masak MPASI setiap hari bikin lelah, Bun?",
+    "subhook": "Yuk intip cara stok bahan biar masak jadi sat-set.",
+    "slides": [
+      {
+        "heading": "Potong saat belanja",
+        "body": "Begitu belanja, langsung cuci dan potong bahan. Simpan di wadah kedap udara."
+      },
+      {
+        "heading": "Bagi per porsi masak",
+        "body": "Bungkus sayur atau protein sesuai kebutuhan sekali masak. Tinggal ambil dari freezer."
+      },
+      {
+        "heading": "Bikin stok kaldu",
+        "body": "Sekali bikin kaldu bisa buat stok seminggu. Bekukan di cetakan es batu ya."
+      }
+    ],
+    "cta_text": "Share ke teman Bunda yang lagi berjuang MPASI ya.",
+    "caption": "Waktu di dapur itu emang berharga banget buat kita ya Bun. Apalagi kalau harus nemenin si kecil sambil masak MPASI. Kuncinya memang di persiapan awal biar nggak drama pas anak sudah lapar. Dengan food prep simpel, Bunda jadi punya waktu lebih buat istirahat. Bunda biasanya paling lama nyiapin bagian apa nih pas masak MPASI? 🥦🍳💛",
+    "hashtags": [
+      "#pikupiku",
+      "#momandkids",
+      "#parentingindonesia",
+      "#ibumuda",
+      "#belajarsambilbermain",
+      "#mpasi",
+      "#tipsdapur",
+      "#foodprep",
+      "#mpasirumahan",
+      "#ibupintar",
+      "#menukeluarga"
+    ],
+    "full_caption": "Waktu di dapur itu emang berharga banget buat kita ya Bun. Apalagi kalau harus nemenin si kecil sambil masak MPASI. Kuncinya memang di persiapan awal biar nggak drama pas anak sudah lapar. Dengan food prep simpel, Bunda jadi punya waktu lebih buat istirahat. Bunda biasanya paling lama nyiapin bagian apa nih pas masak MPASI? 🥦🍳💛\n\n#pikupiku #momandkids #parentingindonesia #ibumuda #belajarsambilbermain #mpasi #tipsdapur #foodprep #mpasirumahan #ibupintar #menukeluarga",
+    "id": "20261214-0917-02",
+    "status": "draft",
+    "scheduled_at": "2026-12-16T12:30:00+07:00",
+    "images": [
+      "slide_01.jpg",
+      "slide_02.jpg",
+      "slide_03.jpg",
+      "slide_04.jpg",
+      "slide_05.jpg"
+    ],
+    "created_at": "2026-12-14T09:17:36.449957+07:00",
+    "attempts": 0
+  },
+  {
+    "pillar": "Curhat Bunda",
+    "topic": "Mengakui perasaan lelah saat mengasuh anak",
+    "hook": "Pernah merasa capek banget jadi ibu?",
+    "subhook": "Tenang Bunda, perasaan itu wajar banget kok.",
+    "slides": [
+      {
+        "heading": "Bukan ibu yang buruk",
+        "body": "Capek itu tandanya Bunda sudah berusaha keras. Wajar kalau sesekali merasa ingin istirahat."
+      },
+      {
+        "heading": "Boleh minta bantuan",
+        "body": "Nggak perlu jadi pahlawan sendirian. Minta tolong Ayah atau keluarga itu sangat boleh."
+      },
+      {
+        "heading": "Istirahat sejenak",
+        "body": "Tinggalkan cucian atau rumah berantakan dulu. Bunda perlu recharge supaya tetap ceria."
+      }
+    ],
+    "cta_text": "Peluk jauh buat Bunda hari ini.",
+    "caption": "Kadang jadi ibu itu terasa berat banget ya, Bun. Ada hari di mana rasanya semua serba berantakan dan energi kita habis. Nggak apa-apa kalau Bunda mau nangis atau sekadar bengong sebentar. Bunda sudah melakukan yang terbaik buat si kecil setiap hari. Hari ini ada momen apa yang bikin Bunda merasa kewalahan? Cerita di sini ya, kita saling menguatkan. 🌈✨💛",
+    "hashtags": [
+      "#pikupiku",
+      "#momandkids",
+      "#parentingindonesia",
+      "#ibumuda",
+      "#belajarsambilbermain",
+      "#curhatbunda",
+      "#ceritaibu",
+      "#semangatbunda",
+      "#parentinglife",
+      "#ibubahagia"
+    ],
+    "full_caption": "Kadang jadi ibu itu terasa berat banget ya, Bun. Ada hari di mana rasanya semua serba berantakan dan energi kita habis. Nggak apa-apa kalau Bunda mau nangis atau sekadar bengong sebentar. Bunda sudah melakukan yang terbaik buat si kecil setiap hari. Hari ini ada momen apa yang bikin Bunda merasa kewalahan? Cerita di sini ya, kita saling menguatkan. 🌈✨💛\n\n#pikupiku #momandkids #parentingindonesia #ibumuda #belajarsambilbermain #curhatbunda #ceritaibu #semangatbunda #parentinglife #ibubahagia",
+    "id": "20261214-0917-03",
+    "status": "draft",
+    "scheduled_at": "2026-12-17T20:30:00+07:00",
+    "images": [
+      "slide_01.jpg",
+      "slide_02.jpg",
+      "slide_03.jpg",
+      "slide_04.jpg",
+      "slide_05.jpg"
+    ],
+    "created_at": "2026-12-14T09:17:36.994350+07:00",
+    "attempts": 0
+  },
+  {
+    "pillar": "Info Produk",
+    "topic": "Mempermudah belajar anak dengan lembar kerja",
+    "hook": "Si kecil mulai bosan main gadget terus?",
+    "subhook": "Yuk alihkan ke aktivitas seru yang bikin dia fokus.",
+    "slides": [
+      {
+        "heading": "Bantu anak tetap fokus",
+        "body": "Aktivitas lembar kerja bisa jadi selingan seru. Si kecil belajar sambil tangan tetap sibuk."
+      },
+      {
+        "heading": "Tidak perlu ribet",
+        "body": "Cukup cetak lembar kerja yang ada di link bio. Siap dipakai kapan saja saat anak bosan."
+      },
+      {
+        "heading": "Belajar jadi santai",
+        "body": "Dari menelusuri garis sampai mengenal angka. Semua bisa dilakukan di rumah bareng Bunda."
+      }
+    ],
+    "cta_text": "Cek template di link bio ya, Bunda.",
+    "caption": "Pernah nggak sih Bun, pas lagi butuh konsentrasi eh si kecil malah minta main gadget terus? Kadang kita pengen dia main yang bermanfaat tapi bingung mau nyiapin apa. Nah, printable worksheets bisa jadi penyelamat Bunda nih. Tinggal cetak, si kecil bisa sibuk mengasah motorik dan logika dengan cara yang menyenangkan. Ada yang sudah coba pakai printable dari pikupiku? 📄✍️✨",
+    "hashtags": [
+      "#pikupiku",
+      "#momandkids",
+      "#parentingindonesia",
+      "#ibumuda",
+      "#belajarsambilbermain",
+      "#printableanak",
+      "#lembarkerjaanak",
+      "#belajardirumah",
+      "#aktivitaskreatif",
+      "#motorikhalus"
+    ],
+    "full_caption": "Pernah nggak sih Bun, pas lagi butuh konsentrasi eh si kecil malah minta main gadget terus? Kadang kita pengen dia main yang bermanfaat tapi bingung mau nyiapin apa. Nah, printable worksheets bisa jadi penyelamat Bunda nih. Tinggal cetak, si kecil bisa sibuk mengasah motorik dan logika dengan cara yang menyenangkan. Ada yang sudah coba pakai printable dari pikupiku? 📄✍️✨\n\n#pikupiku #momandkids #parentingindonesia #ibumuda #belajarsambilbermain #printableanak #lembarkerjaanak #belajardirumah #aktivitaskreatif #motorikhalus",
+    "id": "20261214-0917-04",
+    "status": "draft",
+    "scheduled_at": "2026-12-19T09:00:00+07:00",
+    "images": [
+      "slide_01.jpg",
+      "slide_02.jpg",
+      "slide_03.jpg",
+      "slide_04.jpg",
+      "slide_05.jpg"
+    ],
+    "created_at": "2026-12-14T09:17:37.540979+07:00",
+    "attempts": 0
+  },
+  {
+    "pillar": "Uang Keluarga",
+    "topic": "Cara mencatat pengeluaran harian tanpa pusing",
+    "hook": "Keuangan sering bocor pas akhir bulan?",
+    "subhook": "Yuk mulai catat pengeluaran dengan cara simpel ini.",
+    "slides": [
+      {
+        "heading": "Cukup catat langsung",
+        "body": "Sediakan satu catatan khusus di HP. Langsung catat setiap kali habis belanja apa saja."
+      },
+      {
+        "heading": "Kategorikan yang penting",
+        "body": "Pisahkan pos makan, tagihan, dan kebutuhan anak. Jadi tahu mana yang bisa ditekan."
+      },
+      {
+        "heading": "Evaluasi mingguan",
+        "body": "Nggak perlu nunggu akhir bulan. Cek tiap minggu biar kalau boros bisa langsung rem."
+      }
+    ],
+    "cta_text": "Simpan tips ini biar keuangan aman ya, Bun.",
+    "caption": "Mengatur keuangan keluarga itu memang seni tersendiri ya Bun. Kadang sudah hemat, eh ada saja pengeluaran tak terduga. Kuncinya memang di kedisiplinan mencatat setiap rupiah yang keluar. Kalau dicatat, kita jadi punya gambaran jelas ke mana larinya uang belanja. Bunda biasanya lebih suka mencatat di buku atau aplikasi nih? 💸📒💛",
+    "hashtags": [
+      "#pikupiku",
+      "#momandkids",
+      "#parentingindonesia",
+      "#ibumuda",
+      "#belajarsambilbermain",
+      "#aturuang",
+      "#keuangankeluarga",
+      "#tipshemat",
+      "#ibuhebat",
+      "#manajemenkeuangan",
+      "#parenting"
+    ],
+    "full_caption": "Mengatur keuangan keluarga itu memang seni tersendiri ya Bun. Kadang sudah hemat, eh ada saja pengeluaran tak terduga. Kuncinya memang di kedisiplinan mencatat setiap rupiah yang keluar. Kalau dicatat, kita jadi punya gambaran jelas ke mana larinya uang belanja. Bunda biasanya lebih suka mencatat di buku atau aplikasi nih? 💸📒💛\n\n#pikupiku #momandkids #parentingindonesia #ibumuda #belajarsambilbermain #aturuang #keuangankeluarga #tipshemat #ibuhebat #manajemenkeuangan #parenting",
+    "id": "20261214-0917-05",
+    "status": "draft",
+    "scheduled_at": "2026-12-20T12:30:00+07:00",
+    "images": [
+      "slide_01.jpg",
+      "slide_02.jpg",
+      "slide_03.jpg",
+      "slide_04.jpg",
+      "slide_05.jpg"
+    ],
+    "created_at": "2026-12-14T09:17:38.093075+07:00",
+    "attempts": 0
   }
 ]
